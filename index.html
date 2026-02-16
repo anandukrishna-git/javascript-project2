@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript-project2</title>
+    <style>
+        body {
+            margin: 0px;
+            background-color: cadetblue;
+        }
+
+        .d {
+            display: flex;
+            width: 80%;
+            margin: auto;
+            margin-top: 100px;
+            justify-content: center;
+        }
+
+        #d1 {
+            border: 5px black solid;
+            background-color: black;
+            border-radius: 20px;
+            height: 200px;
+            width: 200px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            color: cadetblue;
+            font-weight: bolder;
+            font-size: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+        }
+
+        #b1,
+        #b2,
+        #b3 {
+            border: 5px black solid;
+            background-color: black;
+            border-radius: 20px;
+            height: 50px;
+            width: 200px;
+            justify-content: center;
+            margin-top: 50px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            color: cadetblue;
+            font-weight: bolder;
+            font-size: larger;
+            font-family: sans-serif;
+        }
+
+        .b{
+            display: flex;
+            flex-direction: column;
+           
+            margin: auto;
+            
+            justify-content: space-between;
+            margin-left: 43.3%;
+        }
+
+        #b1:focus{
+            transform: scale(1.05);
+            opacity: 1.9;
+            cursor: pointer;
+            color: greenyellow;
+            border: 2px greenyellow solid;
+        }
+        #b2:focus{
+            transform: scale(1.05);
+            opacity: 1.9;
+            cursor: pointer;
+            color: aquamarine;
+            border: 2px aquamarine solid;
+        }
+        #b3:focus{
+            transform: scale(1.05);
+            opacity: 1.9;
+            cursor: pointer;
+            color: red;
+            border: 2px red solid;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="d">
+        <div id="d1">0</div>
+    
+    </div>
+
+    <div class="b">
+        <button id="b1" onclick="increment()">increment</button>
+        <button id="b2" onclick="decrement()">decrement</button>
+        <button id="b3" onclick="reset()">Reset</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
